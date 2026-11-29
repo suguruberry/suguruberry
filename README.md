@@ -1,7 +1,8 @@
 <div align="center">
 
 
-<img width="735" height="414" alt="image" src="https://github.com/user-attachments/assets/c572a6a1-8213-49c4-9edf-29cc96fa5aa5" />
+<img width="819" height="271" alt="image" src="https://github.com/user-attachments/assets/35eb889d-6a02-452a-8792-383d816667a5" />
+
 
 
 

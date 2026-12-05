@@ -11,7 +11,8 @@
 
 
 
-[**RENTRY**](https://rentry.co/trythem) ⠀ ![](https://img.shields.io/badge/-%23d40004?style=plastic&label=%F0%9D%97%A3%F0%9D%97%A5%F0%9D%97%A1.%F0%9D%97%96%F0%9D%97%96&labelColor=%23d40004&link=https%3A%2F%2Fpronouns.cc%2F%40bennny)
+[**RENTRY**](https://rentry.co/trythem) ⠀ [![PRNS.CC](https://img.shields.io/badge/-%23d40004?style=plastic&label=%F0%9D%97%A3%F0%9D%97%A5%F0%9D%97%A1.%F0%9D%97%96%F0%9D%97%96&labelColor=%23d40004
+)](https://pronouns.cc/@bennny)
 
  ⠀  [**STRW.PG**](https://tenshadows.straw.page/)
 

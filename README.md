@@ -19,9 +19,8 @@
 
 
 
-****
 <details>
-  <summary> PONY TOWN AWARDS </summary>
+  <summary> pt awards </summary>
   
  **PT'S PETER PARKER:** [ponychievemnts](https://github.com/ponychievements)⠀[ponytown-nominations](https://github.com/ponytown-nominations)⠀[pt-fashion](https://github.com/pt-fashion)⠀[pt-contributers](https://github.com/pt-contributers)⠀[folktwon](https://github.com/FOLKTOWN)⠀[pt-medals](https://github.com/pt-medals) [cosplaytown](https://github.com/cosplaytown)⠀|⠀⠀⠀⠀⠀
  

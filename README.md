@@ -12,8 +12,8 @@
 
 
 [![RENTRY](https://img.shields.io/badge/-%20%2324b32d?style=plastic&label=%F0%9D%97%A5%F0%9D%97%98%F0%9D%97%A1%F0%9D%97%A7%F0%9D%97%A5%F0%9D%97%AC&labelColor=%2324b32d
-)](https://rentry.co/trythem) ⠀ [![PRNS.CC](https://img.shields.io/badge/-%23d40004?style=plastic&label=%F0%9D%97%A3%F0%9D%97%A5%F0%9D%97%A1.%F0%9D%97%96%F0%9D%97%96&labelColor=%23d40004
-)](https://pronouns.cc/@bennny) ⠀ [![STRAW.PG](https://img.shields.io/badge/-%20%23ffdb26?style=plastic&label=%F0%9D%97%A6%F0%9D%97%A7%F0%9D%97%A5%F0%9D%97%94%F0%9D%97%AA%F0%9D%97%A3%F0%9D%97%94%F0%9D%97%9A%F0%9D%97%98&labelColor=%20%23ffdb26
+)](https://rentry.co/trythem)  [![PRNS.CC](https://img.shields.io/badge/-%23d40004?style=plastic&label=%F0%9D%97%A3%F0%9D%97%A5%F0%9D%97%A1.%F0%9D%97%96%F0%9D%97%96&labelColor=%23d40004
+)](https://pronouns.cc/@bennny)  [![STRAW.PG](https://img.shields.io/badge/-%20%23ffdb26?style=plastic&label=%F0%9D%97%A6%F0%9D%97%A7%F0%9D%97%A5%F0%9D%97%94%F0%9D%97%AA%F0%9D%97%A3%F0%9D%97%94%F0%9D%97%9A%F0%9D%97%98&labelColor=%20%23ffdb26
 )](https://tenshadows.straw.page/)
 
 

@@ -18,8 +18,17 @@
  [![STRAW.PG](https://img.shields.io/badge/-%20%23ffdb26?style=plastic&label=%F0%9D%97%A6%F0%9D%97%A7%F0%9D%97%A5%F0%9D%97%94%F0%9D%97%AA%F0%9D%97%A3%F0%9D%97%94%F0%9D%97%9A%F0%9D%97%98&labelColor=%20%23ffdb26
 )](https://tenshadows.straw.page/)
 ****
-![](https://img.shields.io/badge/build-%F0%9D%97%9C%F0%9D%97%97-%23ffdb26?style=flat-square&label=%F0%9D%97%97%F0%9D%97%94%F0%9D%97%A0%F0%9D%97%9C%F0%9D%97%94%F0%9D%97%A1%20%F0%9D%97%AA%F0%9D%97%94%F0%9D%97%AC%F0%9D%97%A1%F0%9D%97%98%20&labelColor=%23d40004
+**FAVORTIES:**
+
+![](https://img.shields.io/badge/build-WAYNE-%23ffd138?style=flat-square&label=DAMIAN&labelColor=%23c70d00
+) ![](https://img.shields.io/badge/build-WAYNE-%23000000?style=flat-square&label=BRUCE&labelColor=%23242424
+) ![](https://img.shields.io/badge/build-WEST-%23ff4d00?style=flat-square&label=WALLY&labelColor=%23ffb300
+) ![](https://img.shields.io/badge/build-ZOLOMON-%23006e7a?style=flat-square&label=HUNTER&labelColor=%23242424
+) ![](https://img.shields.io/badge/build-ALLEN-%23faab2d?style=flat-square&label=BARRY&labelColor=%23b00000
 )
+
+![](https://img.shields.io/badge/build-STARK-%23faca2d?style=flat-square&label=TONY&labelColor=%23b00000
+) ![](https://img.shields.io/badge/build-PARKER-%23ffffff?style=flat-square&label=PETER&labelColor=%23b00000)
 
 ****
 <details>

@@ -11,7 +11,7 @@
 
 
 
-[RENTRY](https://rentry.co/trythem)  [PRNS.CC](https://pronouns.cc/@bennny)  [STRAW.PG](https://tenshadows.straw.page/)
+[RENTRY](https://rentry.co/trythem)  [PRNS.CC](https://pronouns.cc/@bennny) 
 
 
 

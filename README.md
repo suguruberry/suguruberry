@@ -14,7 +14,7 @@
 
 
 
-[RENTRY](https://rentry.co/trythem)  [PRNS.CC](https://pronouns.cc/@LAUFEYSON) 
+[RENTRY](https://rentry.co/trythem)  [PRNS.CC](https://pronouns.cc/@stever) 
 
 
 

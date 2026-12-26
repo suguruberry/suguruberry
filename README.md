@@ -18,7 +18,7 @@
 
 
 
-[RENTRY](https://rentry.co/trythem)  [PRNS.CC](https://pronouns.cc/@antman)  [STRAWPAGE](https://glistener.straw.page/)
+[RENTRY](https://rentry.co/trythem)  [PRNS.CC](https://pronouns.cc/@antman)  [STRAWPAGE](https://tenshadows.straw.page/)
 
 
 

@@ -9,7 +9,8 @@
 
 
 
-<img width="200" height="220" alt="image" src="https://github.com/user-attachments/assets/34019bcc-fa26-4727-b0f7-b3d8c720efd1" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/e837ff06-e1fb-4450-b3b8-829e9371940c" />
+
 
 
 
@@ -35,7 +36,6 @@
 
 
 
-<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/654a9830-b535-4af9-8a63-80b7c9bc1534" />
 
 
 

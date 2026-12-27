@@ -19,7 +19,7 @@
 
 
 
-[RENTRY](https://rentry.co/trythem)  [PRNS.CC](https://pronouns.cc/@antman)  [STRAWPAGE](https://captaiinrogers.straw.page/)
+[RENTRY](https://rentry.co/trythem)ㅤㅤ  [PRNS.CC](https://pronouns.cc/@antman) ㅤ [STRAWPAGE](https://captaiinrogers.straw.page/)
 
 read my strawpage and rentry im begging you
 

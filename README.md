@@ -20,9 +20,9 @@
 
 
 
-[RENTRY](https://rentry.co/trythem)ㅤㅤ  [PRNS.CC](https://pronouns.cc/@antman) ㅤ [STRAWPAGE](https://captaiinrogers.straw.page/)
+[RENTRY](https://pronouns.cc/@supermans)ㅤㅤ  [PRNS.CC](https://pronouns.cc/@antman) ㅤ [STRAWPAGE](https://captaiinrogers.straw.page/)
 
-read my strawpage and rentry im begging you
+please check my links im begging you
 
 
 

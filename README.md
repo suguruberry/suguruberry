@@ -20,7 +20,7 @@
 
 
 
-[RENTRY](https://pronouns.cc/@supermans)ㅤㅤ  [PRNS.CC](https://pronouns.cc/@supermans) ㅤ [STRAWPAGE](https://captaiinrogers.straw.page/)
+[RENTRY](https://rentry.co/trythem)ㅤㅤ  [PRNS.CC](https://pronouns.cc/@supermans) ㅤ [STRAWPAGE](https://captaiinrogers.straw.page/)
 
 please check my links im begging you
 

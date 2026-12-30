@@ -9,7 +9,8 @@
 
 
 
-<img width="400" height="200" alt="71eaab90d9a3c74f6813f712c89d32c5" src="https://github.com/user-attachments/assets/8389fc2e-ff5e-4580-bb66-34f34d7b4dd3" />
+<img width="317" height="430" alt="2026_12_29_0xg_Kleki" src="https://github.com/user-attachments/assets/cbd6aa1b-a520-4d4e-840b-ff92f1242d4e" />
+
 
 
 
